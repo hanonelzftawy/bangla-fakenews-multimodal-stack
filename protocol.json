@@ -1,0 +1,80 @@
+{
+  "release": "v4.0",
+  "mode": "audit",
+  "output_root": "v4_runs",
+  "data_root": "",
+  "external_specs": {},
+  "release_missing_media": [
+    "politics_fake_236",
+    "crime_fake_258",
+    "miscellaneous_fake_390"
+  ],
+  "outer_seeds": [
+    101,
+    307,
+    911
+  ],
+  "outer_folds": 5,
+  "inner_folds": 5,
+  "role_folds": 10,
+  "bootstrap_reps": 10000,
+  "bootstrap_seed": 584687,
+  "similarity_threshold": 0.95,
+  "similarity_block": 128,
+  "image_distance": 6,
+  "text_features": 60000,
+  "base_c": 1.0,
+  "clip_c": 0.2,
+  "meta_c": [
+    0.03,
+    0.3,
+    3.0
+  ],
+  "threshold_min": 0.15,
+  "threshold_max": 0.85,
+  "threshold_count": 71,
+  "probability_clip": 1e-06,
+  "ece_bins": 10,
+  "transformer_epochs": 3,
+  "transformer_max_length": 192,
+  "transformer_lr": 2e-05,
+  "transformer_weight_decay": 0.01,
+  "transformer_warmup_fraction": 0.1,
+  "transformer_batch": 16,
+  "clip_batch": 32,
+  "minimum_gpu_gib": 14,
+  "minimum_disk_gib": 10,
+  "minimum_ram_gib": 8,
+  "pilot_sample_cap": 480,
+  "ocr_workers": 4,
+  "ocr_timeout": 60,
+  "ocr_binary": "tesseract",
+  "ocr_engine_version": "5.3.0",
+  "ocr_language": "ben+eng",
+  "ocr_psm": 11,
+  "ocr_assets_revision": "65727574dfcd264acbb0c3e07860e4e9e9b22185",
+  "ocr_assets": {
+    "ben": "31163084c279aaebd376216f0c3d5c17ad4b5fee8db49dae79c20000b5de5964",
+    "eng": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2"
+  },
+  "model_revisions": {
+    "csebuetnlp/banglabert": "9ce791f330578f50da6bc52b54205166fb5d1c8c",
+    "sentence-transformers/clip-ViT-B-32": "327ab6726d33c0e22f920c83f2ff9e4bd38ca37f",
+    "sentence-transformers/clip-ViT-B-32-multilingual-v1": "58edf8cada9e398793dca955574a48cbb7f18be2"
+  },
+  "banglabert_weights_sha256": "9d33f519f42705d54e65fc1601644a6f4562c3462f96943b32b4184536130f98",
+  "bangla_normalizer_revision": "d405944dde5ceeacb7c2fd3245ae2a9dea5f35c9",
+  "smoke": {
+    "outer_seeds": [
+      101,
+      307
+    ],
+    "outer_folds": 2,
+    "inner_folds": 2,
+    "role_folds": 4,
+    "bootstrap_reps": 30,
+    "text_features": 1000,
+    "transformer_epochs": 1,
+    "sample_count": 192
+  }
+}

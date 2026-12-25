@@ -1,0 +1,1 @@
+Authors should add their chosen open-source license file (e.g., MIT License for code and CC-BY-4.0 for derived aggregate CSVs) before creating the public GitHub release and Zenodo DOI.
